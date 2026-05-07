@@ -24,9 +24,11 @@
      http://127.0.0.1:5000/calculate-args
 
 ## Project structure:
- project
- ├── app.py
- ├── requierment.txt
- ├──README.md
- └── templates
-     └── index.html
+```text
+project/
+├── app.py
+├── requirements.txt
+├── README.md
+└── templates/
+    └── index.html
+```
