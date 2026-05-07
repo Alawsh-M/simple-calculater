@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator - Args</title>
+</head>
+<body>
+
+    <h2>Calculator Using Query Parameters</h2>
+
+    <form action="/calculate-args" method="GET">
+
+        <input type="text" name="expression" placeholder="5+5">
+
+        <button type="submit">Calculate</button>
+
+    </form>
+
+    {% if result is not none %}
+        <h3>Result: {{ result }}</h3>
+    {% endif %}
+
+</body>
+</html>
